@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanzas para Jóvenes</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Finanzas para Jóvenes</h1>
+        <p>Aprendé a manejar tu dinero de manera sencilla</p>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                Finanzas para Jóvenes
+            </a>
+            <buttom class="navbar-toggler" type="buttom"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuBootstrap"
+            aria-controls="menuBootstrap"
+            aria-expanded="false"
+            aria-label="Abrir navegación">
+            
+            <span class="navbar-toggler-icon"></span>
+            </buttom>
+            
+            <div class="collapse navbar-collapse" id="menuBootstrap">
+                <ul class="navbar-nav me-auto mb-2 mb-ig-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ahorro.html">
+                            Ahorro
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="inversiones.html">
+                            Inversiones
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">
+                            Contacto 
+                        </a>
+                    </li>
+                    <!--DESPLEGABLE-->
+                    <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    Más información
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Educación financiera
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Consejo de ahorro
+                            </a>
+                        </li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Recursos
+                            </a>
+                        </li>
+                </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="presentacion">
+            <div>
+                <h2>Aprendé sobre tus finanzas</h2>
+             <p>
+                En este sitio vas a encontrar información sencilla para aprender sobre ahorro, presupuesto e inversiones.
+             </p>
+            </div>
+            <div>
+                <img src="img/finanzas.avif" alt="Ilustración relacionada con las finanzas">
+            </div>
+        </section>
+        <section class="tarjetas-inicio">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="accordion" id="accordionFinanzas">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                     <buttom class="accordion-buttom" type="buttom" 
+                        data-bs-toggle="collapse"
+                        data-bs-target="#preguntaUno"
+                        aria-expanded="true"
+                        aria-controls="preguntaUno">
+                        ¿Por qué es importante ahorrar?
+                     </buttom>
+                    </h2>
+                    <div id="preguntaUno" class="accordion-collapse collapse show" data-bs-parent="#accordionFinanzas">
+                        <div class="accordion-body">
+                            Ahorrar permite guardar una parte del dinero para utilizarla en el futuro y alcanzar diferentes objetivos.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                     <button class="accordion-buttom collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#preguntaDos"
+                        aria-expanded="false"
+                        aria-controls="preguntaDos">
+                        ¿Qué es un presupuesto?
+                     </button>
+                    </h2>
+                    <div id="preguntaDos" class="accordion-collapse collapse" data-bs-parent="#accordionFinanzas">
+                        <div class="accordion-body"> 
+                            Un presupuesto ayuda a organizar los ingresos y los gastos para saber cómo se utiliza el dinero.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                     <button class="accordion-buttom collapsed" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#preguntaTres"
+                        aria-expanded="false"
+                        aria-controls="preguntaTres">
+                        ¿Qué significa invertir?
+                     </button>
+                    </h2>
+                    <div id="preguntaTres" class="accordion-collapse collapse" data-bs-parent="#accordionFinanzas">
+                        <div clas="accordion-body">
+                            Invertir significa destinar dinero a una alternativa esperando obtener un resultado en el futuro.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h2>¿Qué vas a encontrar?</h2>
+            <div>
+                <h3>Ahorro</h3>
+                <p>Aprendé a organizar y ahorrar tu dinero.</p>
+                <a href="ahorro.html" class="btn btn-succes">
+                    Ver ahorro
+                </a>
+            </div>
+            <div>
+                <h3>Presupuesto</h3>
+                <p>Conocé cómo organizar tus ingresos y gastos.</p>
+                <a href="contacto.html" class="btn btn-outline-primary">
+                    Consultar
+                </a>
+            </div>
+            <div>
+                <h3>Inversiones</h3>
+                <p>Conocé algnunos conceptos básicos sobre inversiones.</p>
+                <a href="inversiones.html" class="btn btn-primary">
+                    Ver inversiones
+                </a>
+            </div>
+        </section>
+    </main>
+    <section class="container mt-4 mb-4">
+        <h2>Información Financiera</h2>
+        <ul class="nav nav-tabs" id="finanzasTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <buttom class="nav-link active"
+                id="ahorro-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#ahorro-pane"
+                type="buttom"
+                role="tab">
+                Ahorro
+                </buttom>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link"
+                id="presupuesto-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#presupuesto-pane"
+                type="button"
+                role="tab">
+                Presupuesto
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link"
+                id="inversiones-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#inversiones-pane"
+                type="button"
+                role="tab">
+                Inversiones
+                </button>
+            </li>
+        </ul>
+    </section>
+    <section class="container mt-4 mb-4">
+        <h2>Conceptos Financieros</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Ahorro
+                        </h5>
+                        <p class="card-text">
+                            Aprendé a organizar tu dinero y establecer objetivos de ahorro.
+                        </p>
+                        <a href="ahorro.html" class="btn btn-succes">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Presupuesto
+                        </h5>
+                        <p class="card-text">
+                            Conocé cómo organizar tus ingresos y gastos.
+                        </p>
+                        <a href="contacto.html" class="btn btn-primary">
+                            Consultar
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Inversiones
+                        </h5>
+                        <p class="card-text">
+                            Conocé conceptos bá relacionados con las inversiones.
+                        </p>
+                        <a href="inversiones.html" class="btn btn-dark">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container mt-4 mb-4">
+        <h2>Aprendé sobre finanzas</h2>
+        <div id="carruselFinanzas"
+        class="carrousel slide"
+        data-bs-ride="carrousel">
+        <div class="carrousel-inner">
+            <div class="carrousel-item active">
+                <img src="img/educacion.png" class="d-block w-100" style="height: 300px; object-fit: cover;" alt="Educación Financiera">
+                <div class="carrousel-caption d-none d-md-block">
+                    <h5>Educación Financiera</h5>
+                    <p>
+                        Aprendé conceptos básicos sobre el manejo del dinero.
+                    </p>
+                </div>
+            </div>
+            <div class="carrousel-item">
+                <img src="img/cerdito.avif" class="d-block w-100" style="height: 300px; object-fit: cover;" alt="Ahorro">
+                <div class="carrousel-caption d-none d-md-block">
+                    <h5>Ahorro</h5>
+                    <p>Organizá tu dinero y establecé objetivos.</p>
+                </div>
+            </div>
+            <div class="carrousel-item">
+                <img src="img/bolsa.avif" class="d-block w-100" style="height: 300px; object-fit:cover;" alt="Inversiones">
+                <div clas="carousel-caption d-none d-md-block">
+                    <h5>Inversiones</h5>
+                    <p>Conocé conceptos básicos sobre inversiones</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carruselFinanzas"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span  class="vissualy-hidden">
+            Anterior
+        </span>
+        </button>
+        <button class="carousel-control-next"
+        type="button"
+        data-bs-target="#carruselFinanzas"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">
+            Siguiente
+        </span>
+        </button>
+        </div>
+    </section>
+    <section class="container mt-4 mb-4">
+        <h2>Más sobre Educación Financiera</h2>
+        <button class="btn btn-succes"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#informacionExtra"
+        aria-expanded="false"
+        aria-controls="informacionExtra">
+
+        Mostrar información
+
+        </button>
+        <div class="collapse mt-3" id="informacionExtra">
+            <div class="card card-body">
+                La educación financiera ayuda a comprender conceptos relacionados con el ahorro, los gastos, el presupuesto y las inversiones.
+            </div>
+        </div>
+    </section>
+    <section class="container mt-4 mb-4">
+        <h2>Recursos</h2>
+        <button class="btn btn-dark"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#panelRecursos"
+        aria-controls="panelRecursos">
+        Abrir recursos
+        </button>
+    </section>
+    <div vlass="offcanvas offcanvas-end"
+    tabindex="-1"
+    id="panelRecursos"
+    aria-labelledby="panelRecursosLabel">
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="panelRecursosLabel">
+            Recursos financieros
+        </h5>
+        <button type="button"
+        class="btn-close"
+        data-bs-dismiss="offcanvas"
+        aria-label="Cerrar">
+        </button>
+    </div>
+    <div class="offcanvas-body">
+        <p>
+            En este sitio podés encontrar información sobre ahorro, presupuesto e inversiones.
+        </p>
+        <a href="ahorro.html" class="btn btn-succes mb-2">
+        Ir a Ahorro
+        </a>
+        <a href="inversiones.html" class="btn btn=primary">
+            Ir a Inversiones
+        </a>
+    </div>
+    </div>
+    <section class="container mt-4 mb-4">
+        <h2>Navegación de páginas</h2>
+        <nav aria-label="Navegación de páginas">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled">
+                    <a class="page-link">
+                        Anterior
+                    </a>
+                </li>
+                <li class="page-item active">
+                    <a class="page-link" href="index.html">
+                        1
+                    </a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="ahorro.html">
+                        2
+                    </a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="inversiones.html">
+                        3
+                    </a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="contacto.html">
+                        4
+                    </a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="ahorro.html">
+                        Siguiente
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </section>
+    <footer>
+        <p>Finanzas para Jóvenes 2026</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html> 
